@@ -1,10 +1,10 @@
 module ca
 
-go 1.27.0
+go 1.27.3
 
 require (
 	github.com/gofiber/fiber/v2 v2.52.16
-	github.com/hyperledger/fabric-lib-go v1.1.5
+	github.com/hyperledger/fabric-lib-go v1.1.6
 	github.com/pkg/errors v0.9.1
 )
 
